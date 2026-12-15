@@ -1,0 +1,11 @@
+location_id,municipality,state,zone_code,fcc_max_down_mbps,fcc_max_up_mbps,fcc_tech_type,bead_status,zoning_overlay_flag,max_setback_ft,last_verified_date
+LOC-1001,Travis County,TX,R-1,10,1,DSL,Unserved,FALSE,25,2026-09-15
+LOC-1002,Wake County,NC,C-2,1000,1000,Fiber,Served,FALSE,15,2026-10-01
+LOC-1003,Maricopa County,AZ,MU-1,50,10,Fixed Wireless,Underserved,TRUE,20,2026-08-22
+LOC-1004,Fulton County,GA,I-1,500,50,Cable,Served,FALSE,30,2026-10-12
+LOC-1005,King County,WA,R-2,15,2,Satellite,Unserved,TRUE,25,2026-07-30
+LOC-1006,Dane County,WI,AG-1,20,3,DSL,Unserved,FALSE,50,2026-09-28
+LOC-1007,Boulder County,CO,R-1,80,15,Cable,Underserved,TRUE,20,2026-10-05
+LOC-1008,Mecklenburg County,NC,C-1,1000,500,Fiber,Served,FALSE,10,2026-10-18
+LOC-1009,Franklin County,OH,M-1,25,3,Fixed Wireless,Underserved,FALSE,35,2026-09-04
+LOC-1010,Lane County,OR,RR-5,12,1,DSL,Unserved,TRUE,40,2026-08-14
