@@ -31,3 +31,6 @@ flowchart LR
     E -->|AUTO_APPROVE| F[(Immutable Audit Log<br/>Sheets / GCP BigQuery)]
     E -->|HITL_REVIEW| G[Human-in-the-Loop Email Gate<br/>Approve Override / Reject Filing]
     G --> F
+```
+## Author
+**Dheeraj Ravi** — Enterprise AI & Data Solutions Consultant | [LinkedIn](https://www.linkedin.com/in/dheerajravi995)
